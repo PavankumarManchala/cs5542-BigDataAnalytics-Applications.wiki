@@ -21,4 +21,5 @@
 ![](https://github.com/PavankumarManchala/cs5542-BigDataAnalytics-Applications/blob/master/ICP%209/Documentation/costoutput.PNG?raw=true)
 
 4. Latent space output:
+
 ![](https://github.com/PavankumarManchala/cs5542-BigDataAnalytics-Applications/blob/master/ICP%209/Documentation/output2.PNG?raw=true)
