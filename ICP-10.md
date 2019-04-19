@@ -1,6 +1,6 @@
-**# ICP 10**
-**## Analysis of Supervised learning classifier(Random Forest) on project Data**
-**### By: Pavankumar Manchala, 16**
+**## ICP 10**
+## **Analysis of Supervised learning classifier(Random Forest) on project Data**
+### **By: Pavankumar Manchala, 16**
 
 ### **Output:**
 **Accuracy output:**
